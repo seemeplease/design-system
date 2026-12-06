@@ -1,0 +1,4 @@
+import asset from '../data/head-phones-fill.js'
+import { createComponent } from './create.js'
+
+export default /* @__PURE__ */ createComponent(asset)

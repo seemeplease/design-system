@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_Слой_1" data-name="Слой_1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-labelledby="t-4e71b4ac-da40-5212-bb4b-e3353140af12"><!--smp-a11y-metadata:start SEE-3115--><title id="t-4e71b4ac-da40-5212-bb4b-e3353140af12">An older person standing in profile, leaning on a walking stick.</title><metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description rdf:about="https://assets.seemeplease.com/a/4e71b4ac-da40-5212-bb4b-e3353140af12"><dc:title>An older person standing in profile, leaning on a walking stick.</dc:title><dc:identifier>4e71b4ac-da40-5212-bb4b-e3353140af12</dc:identifier><dc:source>https://assets.seemeplease.com/a/4e71b4ac-da40-5212-bb4b-e3353140af12</dc:source></rdf:Description></rdf:RDF><!-- Licence and rights metadata pending SEE-3012: central.inclusive_asset_license_type_lookup.terms_url is NULL, so no truthful licence statement can be emitted yet. Resolve the terms in force at the dc:source URL above. --></metadata><!--smp-a11y-metadata:end-->
+  <defs>
+    <style>
+      .cls-1 {
+        fill: var(--illo-background, #ffffff);
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: var(--illo-line, #000000);
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3px;
+      }
+
+      .cls-3 {
+        opacity: 0;
+      }
+    
+/* smp-illo-tokens:start SEE-3016 */svg{color:var(--illo-line,#000000)}path,circle,rect,polygon,polyline,ellipse,line{fill:currentColor}@media (prefers-color-scheme: dark){svg{color:var(--illo-line,#ffffff)}svg .cls-1{fill: var(--illo-background, #111928)}svg .cls-2{stroke: var(--illo-line, #ffffff)}}/* smp-illo-tokens:end */
+</style>
+  </defs>
+  <g class="cls-3">
+    <rect class="cls-1" width="1000" height="1000"/>
+  </g>
+  <g>
+    <path class="cls-2" d="M530.98,260.3s8.96,7.77,8.96,18.52c0,8.52,7.12,14.41,10.08,16.49.7.49.84,1.46.33,2.13-1.19,1.55-3.22,3.88-4.43,3.48,0,0,2.99,17.32-2.99,25.09,0,0-27.48,3.58-35.25-13.14"/>
+    <path class="cls-2" d="M493.35,250.14s8.96-12.55,25.69-4.78c16.73,7.77,13.16,16.12,13.16,16.12,0,0-6.58-2.97-7.18,8.38-.6,11.35-1.19,25.69-25.09,31.66,0,0-10.16,5.97,5.38,11.35"/>
+    <path class="cls-2" d="M502.87,311.26c-9.64,5.29-24.54,9.66-37-3.17-20.31-20.91-2.39-48.99-2.39-48.99"/>
+    <path class="cls-2" d="M461.24,263.28s-10.76-13.74,2.69-25.57c4.99-4.39,11.32-7.02,17.95-7.51,7.43-.55,17.14,1.32,20.99,13.46"/>
+    <path class="cls-2" d="M486.96,316.39s-1.15,6.89-6.94,8.56c0,0,12.73,22.92,31.28,32.64,4.14,2.17,8.93-1.48,7.88-6.04l-1.34-5.82c-5.97-16.13,11.65-19.84,11.65-19.84"/>
+    <path class="cls-2" d="M517.84,345.73s23.9,48.99,26.88,62.73c2.99,13.74,2.39,46,2.39,46"/>
+    <path class="cls-2" d="M497.04,346.92s25.58,72.89,25.58,85.44v16.63"/>
+    <path class="cls-2" d="M517.08,336.03s10.32,6.11,13.31,13.88,10.16,33.45,10.16,33.45c0,0,13.14,25.09,11.95,43.01s-2.39,29.27-2.39,29.27"/>
+    <path class="cls-2" d="M480.02,324.95s-17.74,1.07-36.85,24.37c-19.12,23.3-2.39,106.34,5.97,121.87"/>
+    <path class="cls-2" d="M461.09,348.12s24.49-7.17,28.68,23.9c4.18,31.07-5.38,45.43,0,65.13,0,0,21.51,11.73,39.73,11.83,0,0,20.17,4.79,23.08,8.42l-10.83,20.95s-11.83-2.99-18.16,0c0,0-49.61-.65-67.4-20.04-17.79-19.39-11.82-86.89-5.84-98.84"/>
+    <path class="cls-2" d="M436.3,417.02s-9.27,121.67-14.05,133.62c0,0,39.43,43.01,102.75,20.91l-1.44-93.2"/>
+    <path class="cls-2" d="M551.8,458.88s1.88,4.2,7.86,6.11c5.36,1.72,21.8,12.16,17.33,27.65-.69,2.37-3.61,2.91-5.01.92-2.4-3.43-6.46-7.71-12.32-8.81-10.16-1.91-15.81-9.46-15.81-9.46"/>
+    <path class="cls-2" d="M533.58,477.11c-9.95,7.72-5.58,23.35-5.58,23.35h8.09s-5.32-16.19,9.12-23.63"/>
+    <polyline class="cls-2" points="566.21 487.95 566.21 769.89 573.4 769.89 573.4 494.75"/>
+    <path class="cls-2" d="M546.81,478.35l-9.26,81.84s-3.74,6.32-12.62,6.44"/>
+    <path class="cls-2" d="M448.43,568.71l-7.65,177.28s48.39,5.97,60.34-1.19l15.62-170.69"/>
+    <path class="cls-2" d="M445.73,746.54s-1.37,16.18,1.02,17.97c2.19,1.64,60.76,5.28,73.95,1.31,1.54-.46,2.62-1.82,2.72-3.42.28-4.33-1.06-13.74-18.13-12.82,0,0-3.59.55-5.98-3.91"/>
+    <path class="cls-2" d="M550.66,481.21c.63.73-6.81,80.65-6.81,80.65l-6.3-1.66"/>
+    <path class="cls-2" d="M501.42,739.48c6.22-.45,11.48-1.42,14.47-3.21l15.62-170.69"/>
+    <path class="cls-2" d="M523.19,758.82c5.34-.27,9.7-.75,12.29-1.54,1.54-.46,2.62-1.82,2.72-3.42.28-4.33-1.06-13.74-18.13-12.82,0,0-3.59.55-5.98-3.91"/>
+    <path class="cls-2" d="M445.41,758.82s25.05,8.02,78.01,3.57"/>
+    <line class="cls-2" x1="521.91" y1="755.44" x2="538.15" y2="754.57"/>
+  </g>
+</svg>

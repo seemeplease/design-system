@@ -1,0 +1,101 @@
+{
+  "name": "@seemeplease/inclusive-images",
+  "version": "0.1.0",
+  "description": "Inclusive illustrations, icons and pictograms by See Me Please, with their alt text built in. Plain SVG, React, Vue, Angular and HTML.",
+  "license": "SEE LICENSE IN LICENSE-ASSETS.md",
+  "author": "See Me Please",
+  "homepage": "https://assets.seemeplease.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/seemeplease/design-system.git",
+    "directory": "packages/inclusive-images"
+  },
+  "bugs": {
+    "url": "https://github.com/seemeplease/design-system/issues"
+  },
+  "keywords": [
+    "accessibility",
+    "inclusive",
+    "illustrations",
+    "icons",
+    "svg",
+    "react",
+    "vue",
+    "angular",
+    "alt-text",
+    "disability"
+  ],
+  "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
+  "main": "./index.js",
+  "module": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./react": {
+      "types": "./react/index.d.ts",
+      "default": "./react/index.js"
+    },
+    "./vue": {
+      "types": "./vue/index.d.ts",
+      "default": "./vue/index.js"
+    },
+    "./angular": {
+      "types": "./angular/index.d.ts",
+      "default": "./angular/index.js"
+    },
+    "./html": {
+      "types": "./html/index.d.ts",
+      "default": "./html/index.js"
+    },
+    "./assets/*": "./assets/*",
+    "./meta/*": "./meta/*",
+    "./index.json": "./index.json",
+    "./tokens.css": "./tokens.css",
+    "./tokens.json": "./tokens.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "*.js",
+    "*.d.ts",
+    "*.json",
+    "*.css",
+    "*.md",
+    "LICENSE",
+    "NOTICE",
+    "THIRD-PARTY-LICENSES",
+    "assets",
+    "meta",
+    "data",
+    "core",
+    "html",
+    "react",
+    "vue",
+    "angular"
+  ],
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "vue": ">=3.5.0",
+    "@angular/core": ">=19.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "vue": {
+      "optional": true
+    },
+    "@angular/core": {
+      "optional": true
+    }
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="data:," />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Inclusive Images: plain HTML example</title>
+  </head>
+  <body>
+    <main>
+      <h1>Inclusive Images in plain HTML</h1>
+      <!-- A file used directly: give it the alt text from meta/3x-arrows-one-above-target-line-fill.json. -->
+      <p data-test="img"><img id="img" width="48" height="48" alt="" /></p>
+      <p data-test="ink"></p>
+      <p data-test="ink-again"></p>
+      <button type="button" data-test="button"><span></span> Accessibility settings</button>
+      <p data-test="fixed"></p>
+      <p data-test="line"></p>
+      <figure data-test="illustration"></figure>
+      <figure data-test="illustration-label"></figure>
+    </main>
+    <script type="importmap">
+      { "imports": { "@seemeplease/inclusive-images/": "./node_modules/@seemeplease/inclusive-images/", "@seemeplease/inclusive-images": "./node_modules/@seemeplease/inclusive-images/index.js" } }
+    </script>
+    <script type="module">
+      import { aBIcon, africanAmericanManAtLaptop, threeXArrowsOneAboveTargetLineFill, threePeopleInAMeeting } from '@seemeplease/inclusive-images'
+      import { imgAttributes, toSvg } from '@seemeplease/inclusive-images/html/index.js'
+
+      const put = (test, html) => {
+        const slot = document.querySelector(`[data-test="${test}"]`)
+        slot.insertAdjacentHTML('afterbegin', html)
+      }
+      const img = document.getElementById('img')
+      const a = imgAttributes(threeXArrowsOneAboveTargetLineFill)
+      img.src = `./node_modules/@seemeplease/inclusive-images/assets/${a.file}`
+      img.alt = a.alt
+
+      put('ink', toSvg(threeXArrowsOneAboveTargetLineFill, { size: 48, color: '#3e9392' }))
+      put('ink-again', toSvg(threeXArrowsOneAboveTargetLineFill, { size: 48 }))
+      document.querySelector('[data-test="button"] span').outerHTML = toSvg(threeXArrowsOneAboveTargetLineFill, { decorative: true, size: 20 })
+      put('fixed', toSvg(aBIcon, { size: 48 }))
+      put('line', toSvg(threePeopleInAMeeting, { size: 64, strokeWidth: 1.5 }))
+      put('illustration', toSvg(africanAmericanManAtLaptop, { width: 400 }))
+      put('illustration-label', toSvg(africanAmericanManAtLaptop, { height: 120, label: 'Our team, working from home' }))
+    </script>
+  </body>
+</html>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_Слой_1" data-name="Слой_1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-labelledby="t-0f05f0a8-2561-57c6-8bf5-3803ee98b0ef"><!--smp-a11y-metadata:start SEE-3115--><title id="t-0f05f0a8-2561-57c6-8bf5-3803ee98b0ef">A woman walking with a long cane, sweeping it across the ground in front of her.</title><metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description rdf:about="https://assets.seemeplease.com/a/0f05f0a8-2561-57c6-8bf5-3803ee98b0ef"><dc:title>A woman walking with a long cane, sweeping it across the ground in front of her.</dc:title><dc:identifier>0f05f0a8-2561-57c6-8bf5-3803ee98b0ef</dc:identifier><dc:source>https://assets.seemeplease.com/a/0f05f0a8-2561-57c6-8bf5-3803ee98b0ef</dc:source></rdf:Description></rdf:RDF><!-- Licence and rights metadata pending SEE-3012: central.inclusive_asset_license_type_lookup.terms_url is NULL, so no truthful licence statement can be emitted yet. Resolve the terms in force at the dc:source URL above. --></metadata><!--smp-a11y-metadata:end-->
+  <defs>
+    <style>
+      .cls-1 {
+        fill: var(--illo-background, #ffffff);
+      }
+
+      .cls-2 {
+        opacity: 0;
+      }
+
+      .cls-3 {
+        fill: none;
+        stroke: var(--illo-line, #000000);
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 4.01px;
+      }
+    
+/* smp-illo-tokens:start SEE-3016 */svg{color:var(--illo-line,#000000)}path,circle,rect,polygon,polyline,ellipse,line{fill:currentColor}@media (prefers-color-scheme: dark){svg{color:var(--illo-line,#ffffff)}svg .cls-1{fill: var(--illo-background, #111928)}svg .cls-3{stroke: var(--illo-line, #ffffff)}}/* smp-illo-tokens:end */
+</style>
+  </defs>
+  <g class="cls-2">
+    <rect class="cls-1" width="1000" height="1000"/>
+  </g>
+  <g>
+    <path class="cls-3" d="M482.8,489.47l-74.79-14.77s52.15-80.56,35.85-149.47c-16.3-68.92,45.63-82.88,45.63-82.88,12.57-14.9,3.73-52.62,3.73-52.62,25.14-6.05,36.09-38.88,36.09-38.88,0,0,7.22-22.58-51.92-12.34,0,0-26.08,10.24-29.8,45.17-3.73,34.92-44.7,15.37-44.24,82.42.47,67.05-58.21,66.12-10.71,132.24,0,0,20.95,33.53,30.73,45.63"/>
+    <path class="cls-3" d="M516.26,495.6l20.73,3.32,1.2.23c-21.06-45.34-8.32-126.66,2.99-145.51,11.18-18.63,5.12-30.27-10.48-56.75-15.6-26.49-41.21-54.54-41.21-54.54"/>
+    <path class="cls-3" d="M528.64,152.67s8.54,8.42,10.68,19.63c.9,4.73,2.72,9.24,5.5,13.18,2.12,3.01,4.56,6.35,6.59,8.75.51.6.4,1.5-.23,1.98l-4.41,3.31s1.43,15.4-1.36,24.84c-.65,2.21-2.55,3.84-4.83,4.2-7.66,1.22-26.05,2.88-31.53-8.09"/>
+    <path class="cls-3" d="M506.2,262.11s8.08-29.48,18.04-33"/>
+    <path class="cls-3" d="M413.51,475.74s-10.16,78.13,9.4,170.32l-96.39,104.3s7.92,17.23,26.54,32.13l113.62-103.37s12.11-3.73,12.11-28.4,1.4-99.65,1.4-99.65"/>
+    <path class="cls-3" d="M513.06,555.97l-23.56,120.88-35.85,125.67s-21.42,1.86-37.72-2.79l6.34-80.19"/>
+    <line class="cls-3" x1="525.44" y1="496.75" x2="520.61" y2="525.51"/>
+    <path class="cls-3" d="M327.39,752.08s-9.71,12.72-27.87,8.06c-18.16-4.66-11.64,49.36-17.69,69.85-5.34,18.07,14.3,37.58,34.67,31.73,7.5-2.16,10.18-11.74,4.6-17.19-.2-.19-.4-.38-.62-.56-6.05-5.12,17.21-53.46,27.23-66.08"/>
+    <path class="cls-3" d="M314.32,760.26s-22.52,31.35-12.84,42.63c0,0,23.66,4.29,27.85,8.02"/>
+    <path class="cls-3" d="M418.45,800.38s-.66,15.97-15.1,47.47c0,0-5.2,15.22,15.1,12.42,16.99-2.35,75.05,9.84,93.84-.02,4.63-2.43,4.24-9.23-.55-11.32l-53.9-23.59s-10.54-2.8-8.06-22.59"/>
+    <path class="cls-3" d="M412.46,825.25s38.32,22.44,50.69,2.42"/>
+    <g>
+      <g>
+        <path class="cls-3" d="M542.64,476.65c-.7.76-5.61-8.1-8.04-12.52-1.42-2.58-2.25-6.01-2.7-8.42-.39-2.1-1.1-4.13-2.11-6.01l-.06-.11"/>
+        <path class="cls-3" d="M546.17,435.64l10.61,16.55c1.31,2.04,2.48,4.16,3.53,6.34,3.44,7.21,10.91,23.56,10.1,28.12-1.05,5.91-.97,18.8-1.45,19.37-.48.57-1.83-.4-2.77-3.2-.95-2.8-1.6-12.22-1.94-12.88-.34-.66-3.9-10.18-3.9-10.18,0,0-1.94,6.44-2.38,8.68-.45,2.24-3.53.04-4.75-2.17-.93-1.69-.56-7.64-.33-10.32.07-.84-.26-1.67-.9-2.22s-1.5-1.32-2.41-2.13"/>
+        <path class="cls-3" d="M561.28,472.32c.05,2.01.02,3.71-.17,4.2-.56,1.39-.76,3.24-.76,3.24"/>
+      </g>
+      <g>
+        <polyline class="cls-3" points="703.03 798.49 576.47 531.56 570.86 534.62 697.25 801.21"/>
+        <polyline class="cls-3" points="552.71 478.32 542.31 456.01 534.99 459.87 569.29 535.28 577.33 531.17 557.7 489.04"/>
+        <circle class="cls-3" cx="705.68" cy="811.62" r="13.39"/>
+      </g>
+    </g>
+    <path class="cls-3" d="M530.81,451.91l15.36-16.27s1.46-14.36-17.45-31.88"/>
+    <g>
+      <path class="cls-3" d="M485.58,264.66s-39.45-9.87-39.42,54.87,23.54,148.51,36.38,162.84l7.93,32.43,27.08-4.74-4.53-34.71s2.64-30.04-11.15-76.34c0,0,19.91-124.99-16.28-134.35Z"/>
+      <path class="cls-3" d="M515.21,512.48c3.07,7.77,9.35,24.02,8.83,25.82-.68,2.38-2.74,11.89-2.74,11.89,0,0-5.11,4.07-7.49,5.08-2.38,1.01-5.78.67-8.16.66-2.38,0-6.45-2.73-6.45-2.73,0,0-5.77-4.43-5.08-6.81.68-2.38,4.76-3.39,4.77-4.41l.02-7.14s-3.72-9.52-3.71-13.94v-5.93"/>
+      <polyline class="cls-3" points="518.99 539.66 516.39 551 507.76 556.27"/>
+      <path class="cls-3" d="M513.69,540.56s-1.99,9.22-3.05,10.13c-1.06.91-9.84,2.7-9.84,2.7"/>
+      <path class="cls-3" d="M505.99,538.88s-2.29,7.86-3.04,8.76c-.76.91-6.36,2.41-6.36,2.41"/>
+    </g>
+  </g>
+</svg>

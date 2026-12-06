@@ -1,0 +1,91 @@
+{
+  "assetId": "f8c49e89-8e23-5ee8-be0d-a0e2cacb6ab4",
+  "slug": "african-american-man-at-laptop-sunflower-shorts",
+  "version": 1,
+  "canonicalUrl": "https://assets.seemeplease.com/a/f8c49e89-8e23-5ee8-be0d-a0e2cacb6ab4",
+  "recordHash": "55860565a23622c8",
+  "accessibility": {
+    "altShort": "A man working at a laptop, wearing sunflower shorts.",
+    "altLong": null,
+    "altLocale": "en-GB",
+    "decorativeGuidance": "informative",
+    "reducedMotionFallbackAssetId": null
+  },
+  "contrast": {
+    "status": "unmeasured",
+    "verifiedAt": null,
+    "byColourway": []
+  },
+  "licence": {
+    "code": "oss-attribution",
+    "displayName": "Free to use, attribution required, no resale/redistribution",
+    "termsUrl": "https://assets.seemeplease.com/licence",
+    "termsVersion": "placeholder",
+    "isOpenTier": true,
+    "attribution": "Illustration by See Me Please, seemeplease.com",
+    "status": "placeholder"
+  },
+  "provenance": {
+    "seriesCode": "vibrant-wfh",
+    "seriesDisplayName": "Vibrant WFH",
+    "rightsBasis": "Full assignment of copyright to See Me Please, exclusive, unconditional, perpetual and worldwide. Confirmed by Katie McDermott (CEO) on 2026-08-24 and restated on 2026-08-29 as a definitive, unconditional decision covering the entire illustration library, all series, all assets, not conditional on any further paperwork. Ownership only: the onward licence terms are a separate, still-open question tracked on SEE-3012 and are not recorded in this column.",
+    "artist": null,
+    "commissionedFrom": null,
+    "contractReference": null,
+    "deliveredAt": null
+  },
+  "representation": {
+    "raceEthnicity": [
+      "African American",
+      "North American"
+    ],
+    "gender": "man",
+    "ageBand": null,
+    "isGroupScene": false
+  },
+  "facets": {
+    "type": "illustration",
+    "artStyle": "colour-pictogram",
+    "subjectSlug": null,
+    "categoryCode": null,
+    "contextCode": null,
+    "assistiveItems": [],
+    "scene": null,
+    "directionalityRtlSensitive": false
+  },
+  "representativeVariant": "light.transparent.svg",
+  "variants": [
+    {
+      "variant": "dark.filled.svg",
+      "rendition": "dark.filled",
+      "format": "svg",
+      "opticalSize": "default",
+      "theme": "dark",
+      "background": "filled"
+    },
+    {
+      "variant": "dark.transparent.svg",
+      "rendition": "dark.transparent",
+      "format": "svg",
+      "opticalSize": "default",
+      "theme": "dark",
+      "background": "transparent"
+    },
+    {
+      "variant": "light.filled.svg",
+      "rendition": "light.filled",
+      "format": "svg",
+      "opticalSize": "default",
+      "theme": "light",
+      "background": "filled"
+    },
+    {
+      "variant": "light.transparent.svg",
+      "rendition": "light.transparent",
+      "format": "svg",
+      "opticalSize": "default",
+      "theme": "light",
+      "background": "transparent"
+    }
+  ]
+}

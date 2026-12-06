@@ -1,0 +1,5 @@
+Third-party licences for @seemeplease/inclusive-images
+
+This package includes no third-party software. It has no runtime
+dependencies. React, Vue and Angular are optional peer dependencies that you
+install yourself, under their own licences.

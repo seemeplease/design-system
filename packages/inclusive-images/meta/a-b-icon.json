@@ -1,0 +1,72 @@
+{
+  "assetId": "6aac32f8-1e50-597d-989d-bad4288083c9",
+  "slug": "a-b-icon",
+  "version": 1,
+  "canonicalUrl": "https://assets.seemeplease.com/a/6aac32f8-1e50-597d-989d-bad4288083c9",
+  "recordHash": "48069d5d7bd0b952",
+  "accessibility": {
+    "altShort": "The letters A and B, outlined and shaded, separated by a slash.",
+    "altLong": null,
+    "altLocale": "en-GB",
+    "decorativeGuidance": "informative",
+    "reducedMotionFallbackAssetId": null
+  },
+  "contrast": {
+    "status": "unmeasured",
+    "verifiedAt": null,
+    "byColourway": []
+  },
+  "licence": {
+    "code": "oss-attribution",
+    "displayName": "Free to use, attribution required, no resale/redistribution",
+    "termsUrl": "https://assets.seemeplease.com/licence",
+    "termsVersion": "placeholder",
+    "isOpenTier": true,
+    "attribution": "Illustration by See Me Please, seemeplease.com",
+    "status": "placeholder"
+  },
+  "provenance": {
+    "seriesCode": "inclusive-icons-stroke-1",
+    "seriesDisplayName": "Inclusive icons: stroke",
+    "rightsBasis": "Full assignment of copyright to See Me Please, exclusive, unconditional, perpetual and worldwide. Confirmed by Katie McDermott (CEO) on 2026-08-24 and restated on 2026-08-29 as a definitive, unconditional decision covering the entire illustration library, all series, all assets, not conditional on any further paperwork. Ownership only: the onward licence terms are a separate, still-open question tracked on SEE-3012 and are not recorded in this column.",
+    "artist": null,
+    "commissionedFrom": null,
+    "contractReference": null,
+    "deliveredAt": null
+  },
+  "representation": {
+    "raceEthnicity": [],
+    "gender": null,
+    "ageBand": null,
+    "isGroupScene": false
+  },
+  "facets": {
+    "type": "icon",
+    "artStyle": "fill",
+    "subjectSlug": null,
+    "categoryCode": null,
+    "contextCode": null,
+    "assistiveItems": [],
+    "scene": null,
+    "directionalityRtlSensitive": false
+  },
+  "representativeVariant": "fill.svg",
+  "variants": [
+    {
+      "variant": "fill.svg",
+      "rendition": "fill",
+      "format": "svg",
+      "opticalSize": "default",
+      "theme": null,
+      "background": null
+    },
+    {
+      "variant": "line-art.svg",
+      "rendition": "line-art",
+      "format": "svg",
+      "opticalSize": "default",
+      "theme": null,
+      "background": null
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_Слой_1" data-name="Слой_1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-labelledby="t-24107da3-0606-5f9e-962c-26a26bce11a1"><!--smp-a11y-metadata:start SEE-3115--><title id="t-24107da3-0606-5f9e-962c-26a26bce11a1">A man holding both thumbs up in front of him.</title><metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description rdf:about="https://assets.seemeplease.com/a/24107da3-0606-5f9e-962c-26a26bce11a1"><dc:title>A man holding both thumbs up in front of him.</dc:title><dc:identifier>24107da3-0606-5f9e-962c-26a26bce11a1</dc:identifier><dc:source>https://assets.seemeplease.com/a/24107da3-0606-5f9e-962c-26a26bce11a1</dc:source></rdf:Description></rdf:RDF><!-- Licence and rights metadata pending SEE-3012: central.inclusive_asset_license_type_lookup.terms_url is NULL, so no truthful licence statement can be emitted yet. Resolve the terms in force at the dc:source URL above. --></metadata><!--smp-a11y-metadata:end-->
+  <defs>
+    <style>
+      .cls-1 {
+        fill: var(--illo-background, #ffffff);
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: var(--illo-line, #000000);
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3px;
+      }
+
+      .cls-3 {
+        opacity: 0;
+      }
+    
+/* smp-illo-tokens:start SEE-3016 */svg{color:var(--illo-line,#000000)}path,circle,rect,polygon,polyline,ellipse,line{fill:currentColor}@media (prefers-color-scheme: dark){svg{color:var(--illo-line,#ffffff)}svg .cls-1{fill: var(--illo-background, #111928)}svg .cls-2{stroke: var(--illo-line, #ffffff)}}/* smp-illo-tokens:end */
+</style>
+  </defs>
+  <g class="cls-3">
+    <rect class="cls-1" width="1000" height="1000"/>
+  </g>
+  <g>
+    <g>
+      <path class="cls-2" d="M516.19,319.03s-48.13,32.37-96.69-4.86c0,0,10.98-41.28,60.38-41.68,0,0,43.49-1.21,51.51,25.9,0,0,20.69,3.64,2.96,67.18,0,0-10.39-5.69-5.78-21.74.72-2.5.61-5.15-.42-7.55-1.86-4.37-5.57-11.37-11.96-17.24Z"/>
+      <path class="cls-2" d="M440.38,326.26s-3.25,5.03-5.43,9.59c-1.37,2.87-1.47,6.14-.36,9.12,1.7,4.54,3.14,13.06-5.34,20.61,0,0-10.05-24.2-6.33-48.89"/>
+      <path class="cls-2" d="M429.25,365.57s8.84,75.99,51.27,75.99h1.69c42.43,0,52.14-75.99,52.14-75.99"/>
+    </g>
+    <path class="cls-2" d="M389.94,568.84l6.1,145s131.6,14.18,180.05-.79c0,0,7.8-82.62,6.31-149.97"/>
+    <g>
+      <path class="cls-2" d="M589.85,471.58c15.32,3.5,29.88,12.21,39.63,24.85,10.37,13.44,19.15,26.66,29.59,55.93"/>
+      <path class="cls-2" d="M515.62,422.24s-.16,34.46,19.04,39.69c.76.21,1.52.43,2.28.66,3.07.93,13.01,3.09,22.5,4.85"/>
+      <path class="cls-2" d="M522.15,510.13s-15.99,14.92,1.42,22.29l37.18-1.67"/>
+      <path class="cls-2" d="M523.57,532.42s-8.07,15.18,8.53,18.98h26.34"/>
+      <path class="cls-2" d="M561.25,504.12l-39.1,6.01c-3.37-1.24-5.8-3.63-6.58-7.67-3.82-19.74,52.07-20.07,52.07-20.07,0,0-20.29-35.11-4.12-52.89,3.85-4.23,10.83-2.72,12.53,2.74l6.54,21.01c2.16,9.31,11.12,30.29,14.57,37.19,3.94,7.88,10.15,19.54,45.65,44.32,22.55,15.74,22.94,36.35,20.22,49.29-2.79,13.3-14.47,22.93-28.06,22.83-6.79-.05-11.76-1.95-11.76-1.95-30.81-12.39-38.06-43.07-38.06-43.07-17.64,9.99-39.35,6.48-47.02,4.76-2.75-.61-5.18-2.29-6.61-4.72-3.21-5.46.57-10.5.57-10.5"/>
+    </g>
+    <g>
+      <path class="cls-2" d="M374.82,474.27c-15.32,3.5-29.88,12.21-39.63,24.85-10.37,13.44-19.15,26.66-29.59,55.93"/>
+      <path class="cls-2" d="M449.05,424.92s.16,34.46-19.04,39.69c-.76.21-1.52.43-2.28.66-3.07.93-13.01,3.09-22.5,4.85"/>
+      <path class="cls-2" d="M442.52,512.81s15.99,14.92-1.42,22.29l-37.18-1.67"/>
+      <path class="cls-2" d="M441.1,535.1s8.07,15.18-8.53,18.98h-26.34"/>
+      <path class="cls-2" d="M403.42,506.8l39.1,6.01c3.37-1.24,5.8-3.63,6.58-7.67,3.82-19.74-52.07-20.07-52.07-20.07,0,0,20.29-35.11,4.12-52.89-3.85-4.23-10.83-2.72-12.53,2.74l-6.54,21.01c-2.16,9.31-11.12,30.29-14.57,37.19-3.94,7.88-10.15,19.54-45.65,44.32-22.55,15.74-22.94,36.35-20.22,49.29,2.79,13.3,14.47,22.93,28.06,22.83,6.79-.05,11.76-1.95,11.76-1.95,30.81-12.39,38.06-43.07,38.06-43.07,17.64,9.99,39.35,6.48,47.02,4.76,2.75-.61,5.18-2.29,6.61-4.72,3.21-5.46-.57-10.5-.57-10.5"/>
+    </g>
+  </g>
+</svg>

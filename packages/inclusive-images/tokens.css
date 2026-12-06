@@ -1,0 +1,15 @@
+/*
+ * @seemeplease/inclusive-images tokens. Optional: the components work without it.
+ *
+ * --illo-ink  The ink of every ink icon. Unset, ink icons follow the text
+ *             colour around them. Set it once to theme them all, for example:
+ *
+ *               :root { --illo-ink: var(--your-brand-ink); }
+ *
+ * There is no token for any other colour. Fixed-colour icons, line icons and
+ * illustrations keep the colours they were drawn with, and colours that
+ * represent people are never tokens.
+ */
+svg[data-smp-asset] {
+  flex-shrink: 0;
+}

@@ -1,0 +1,91 @@
+{
+  "assetId": "a5aaec3d-e9e8-54ea-9078-05e22305db4b",
+  "slug": "south-american-woman-at-laptop-guide-dog",
+  "version": 1,
+  "canonicalUrl": "https://assets.seemeplease.com/a/a5aaec3d-e9e8-54ea-9078-05e22305db4b",
+  "recordHash": "2d18554331438127",
+  "accessibility": {
+    "altShort": "A woman working at a laptop, a guide dog in harness at her feet.",
+    "altLong": null,
+    "altLocale": "en-GB",
+    "decorativeGuidance": "informative",
+    "reducedMotionFallbackAssetId": null
+  },
+  "contrast": {
+    "status": "unmeasured",
+    "verifiedAt": null,
+    "byColourway": []
+  },
+  "licence": {
+    "code": "oss-attribution",
+    "displayName": "Free to use, attribution required, no resale/redistribution",
+    "termsUrl": "https://assets.seemeplease.com/licence",
+    "termsVersion": "placeholder",
+    "isOpenTier": true,
+    "attribution": "Illustration by See Me Please, seemeplease.com",
+    "status": "placeholder"
+  },
+  "provenance": {
+    "seriesCode": "vibrant-wfh",
+    "seriesDisplayName": "Vibrant WFH",
+    "rightsBasis": "Full assignment of copyright to See Me Please, exclusive, unconditional, perpetual and worldwide. Confirmed by Katie McDermott (CEO) on 2026-08-24 and restated on 2026-08-29 as a definitive, unconditional decision covering the entire illustration library, all series, all assets, not conditional on any further paperwork. Ownership only: the onward licence terms are a separate, still-open question tracked on SEE-3012 and are not recorded in this column.",
+    "artist": null,
+    "commissionedFrom": null,
+    "contractReference": null,
+    "deliveredAt": null
+  },
+  "representation": {
+    "raceEthnicity": [
+      "Central American",
+      "South American"
+    ],
+    "gender": "woman",
+    "ageBand": null,
+    "isGroupScene": false
+  },
+  "facets": {
+    "type": "illustration",
+    "artStyle": "colour-pictogram",
+    "subjectSlug": null,
+    "categoryCode": null,
+    "contextCode": null,
+    "assistiveItems": [],
+    "scene": null,
+    "directionalityRtlSensitive": false
+  },
+  "representativeVariant": "light.transparent.svg",
+  "variants": [
+    {
+      "variant": "dark.filled.svg",
+      "rendition": "dark.filled",
+      "format": "svg",
+      "opticalSize": "default",
+      "theme": "dark",
+      "background": "filled"
+    },
+    {
+      "variant": "dark.transparent.svg",
+      "rendition": "dark.transparent",
+      "format": "svg",
+      "opticalSize": "default",
+      "theme": "dark",
+      "background": "transparent"
+    },
+    {
+      "variant": "light.filled.svg",
+      "rendition": "light.filled",
+      "format": "svg",
+      "opticalSize": "default",
+      "theme": "light",
+      "background": "filled"
+    },
+    {
+      "variant": "light.transparent.svg",
+      "rendition": "light.transparent",
+      "format": "svg",
+      "opticalSize": "default",
+      "theme": "light",
+      "background": "transparent"
+    }
+  ]
+}

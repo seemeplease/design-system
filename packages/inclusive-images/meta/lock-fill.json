@@ -1,0 +1,96 @@
+{
+  "assetId": "1f4a5053-4d81-5f9a-9d2c-b7e34b18d724",
+  "slug": "lock-fill",
+  "version": 1,
+  "canonicalUrl": "https://assets.seemeplease.com/a/1f4a5053-4d81-5f9a-9d2c-b7e34b18d724",
+  "recordHash": "7bd07c3d26962101",
+  "accessibility": {
+    "altShort": "A closed padlock with its shackle down.",
+    "altLong": null,
+    "altLocale": "en-GB",
+    "decorativeGuidance": "informative",
+    "reducedMotionFallbackAssetId": null
+  },
+  "contrast": {
+    "status": "unmeasured",
+    "verifiedAt": null,
+    "byColourway": []
+  },
+  "licence": {
+    "code": "oss-attribution",
+    "displayName": "Free to use, attribution required, no resale/redistribution",
+    "termsUrl": "https://assets.seemeplease.com/licence",
+    "termsVersion": "placeholder",
+    "isOpenTier": true,
+    "attribution": "Illustration by See Me Please, seemeplease.com",
+    "status": "placeholder"
+  },
+  "provenance": {
+    "seriesCode": "inclusive-icons-fill-1",
+    "seriesDisplayName": "Inclusive icons: fill",
+    "rightsBasis": "Full assignment of copyright to See Me Please, exclusive, unconditional, perpetual and worldwide. Confirmed by Katie McDermott (CEO) on 2026-08-24 and restated on 2026-08-29 as a definitive, unconditional decision covering the entire illustration library, all series, all assets, not conditional on any further paperwork. Ownership only: the onward licence terms are a separate, still-open question tracked on SEE-3012 and are not recorded in this column.",
+    "artist": null,
+    "commissionedFrom": null,
+    "contractReference": null,
+    "deliveredAt": null
+  },
+  "representation": {
+    "raceEthnicity": [],
+    "gender": null,
+    "ageBand": null,
+    "isGroupScene": false
+  },
+  "facets": {
+    "type": "icon",
+    "artStyle": "fill",
+    "subjectSlug": null,
+    "categoryCode": null,
+    "contextCode": null,
+    "assistiveItems": [],
+    "scene": null,
+    "directionalityRtlSensitive": false
+  },
+  "representativeVariant": "light.transparent.svg",
+  "variants": [
+    {
+      "variant": "light.transparent.default.png",
+      "rendition": "light.transparent",
+      "format": "png",
+      "opticalSize": "default",
+      "theme": "light",
+      "background": "transparent"
+    },
+    {
+      "variant": "light.transparent.hero.png",
+      "rendition": "light.transparent",
+      "format": "png",
+      "opticalSize": "hero",
+      "theme": "light",
+      "background": "transparent"
+    },
+    {
+      "variant": "light.transparent.micro.png",
+      "rendition": "light.transparent",
+      "format": "png",
+      "opticalSize": "micro",
+      "theme": "light",
+      "background": "transparent"
+    },
+    {
+      "variant": "light.transparent.small.png",
+      "rendition": "light.transparent",
+      "format": "png",
+      "opticalSize": "small",
+      "theme": "light",
+      "background": "transparent"
+    },
+    {
+      "variant": "light.transparent.svg",
+      "rendition": "light.transparent",
+      "format": "svg",
+      "opticalSize": "default",
+      "theme": "light",
+      "background": "transparent"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "assetId": "0f944b7d-1953-526b-b106-f29d78fa63c7",
+  "slug": "student-icon-with-guidedog",
+  "version": 1,
+  "canonicalUrl": "https://assets.seemeplease.com/a/0f944b7d-1953-526b-b106-f29d78fa63c7",
+  "recordHash": "4a5253701cb3c4a9",
+  "accessibility": {
+    "altShort": "A student with a backpack, standing with a dog in a guide-dog harness.",
+    "altLong": null,
+    "altLocale": "en-GB",
+    "decorativeGuidance": "informative",
+    "reducedMotionFallbackAssetId": null
+  },
+  "contrast": {
+    "status": "unmeasured",
+    "verifiedAt": null,
+    "byColourway": []
+  },
+  "licence": {
+    "code": "oss-attribution",
+    "displayName": "Free to use, attribution required, no resale/redistribution",
+    "termsUrl": "https://assets.seemeplease.com/licence",
+    "termsVersion": "placeholder",
+    "isOpenTier": true,
+    "attribution": "Illustration by See Me Please, seemeplease.com",
+    "status": "placeholder"
+  },
+  "provenance": {
+    "seriesCode": "sketch-icons",
+    "seriesDisplayName": "Sketch icons",
+    "rightsBasis": "Full assignment of copyright to See Me Please, exclusive, unconditional, perpetual and worldwide. Confirmed by Katie McDermott (CEO) on 2026-08-24 and restated on 2026-08-29 as a definitive, unconditional decision covering the entire illustration library, all series, all assets, not conditional on any further paperwork. Ownership only: the onward licence terms are a separate, still-open question tracked on SEE-3012 and are not recorded in this column.",
+    "artist": null,
+    "commissionedFrom": null,
+    "contractReference": null,
+    "deliveredAt": null
+  },
+  "representation": {
+    "raceEthnicity": [],
+    "gender": null,
+    "ageBand": null,
+    "isGroupScene": false
+  },
+  "facets": {
+    "type": "icon",
+    "artStyle": "sketch",
+    "subjectSlug": null,
+    "categoryCode": null,
+    "contextCode": null,
+    "assistiveItems": [],
+    "scene": null,
+    "directionalityRtlSensitive": false
+  },
+  "representativeVariant": "without-blob.svg",
+  "variants": [
+    {
+      "variant": "with-blob.svg",
+      "rendition": "with-blob",
+      "format": "svg",
+      "opticalSize": "default",
+      "theme": null,
+      "background": null
+    },
+    {
+      "variant": "without-blob.svg",
+      "rendition": "without-blob",
+      "format": "svg",
+      "opticalSize": "default",
+      "theme": null,
+      "background": null
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_Слой_1" data-name="Слой_1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-labelledby="t-523beaee-c528-550a-8d87-c22ed8cf58df"><!--smp-a11y-metadata:start SEE-3115--><title id="t-523beaee-c528-550a-8d87-c22ed8cf58df">A desktop monitor with a speaker on screen, sound coming from it.</title><metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description rdf:about="https://assets.seemeplease.com/a/523beaee-c528-550a-8d87-c22ed8cf58df"><dc:title>A desktop monitor with a speaker on screen, sound coming from it.</dc:title><dc:identifier>523beaee-c528-550a-8d87-c22ed8cf58df</dc:identifier><dc:source>https://assets.seemeplease.com/a/523beaee-c528-550a-8d87-c22ed8cf58df</dc:source></rdf:Description></rdf:RDF><!-- Licence and rights metadata pending SEE-3012: central.inclusive_asset_license_type_lookup.terms_url is NULL, so no truthful licence statement can be emitted yet. Resolve the terms in force at the dc:source URL above. --></metadata><!--smp-a11y-metadata:end-->
+  <defs>
+    <style>
+      .cls-1 {
+        fill: var(--illo-background, #ffffff);
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: var(--illo-line, #000000);
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3px;
+      }
+
+      .cls-3 {
+        opacity: 0;
+      }
+    
+/* smp-illo-tokens:start SEE-3016 */svg{color:var(--illo-line,#000000)}path,circle,rect,polygon,polyline,ellipse,line{fill:currentColor}@media (prefers-color-scheme: dark){svg{color:var(--illo-line,#ffffff)}svg .cls-1{fill: var(--illo-background, #111928)}svg .cls-2{stroke: var(--illo-line, #ffffff)}}/* smp-illo-tokens:end */
+</style>
+  </defs>
+  <g class="cls-3">
+    <rect class="cls-1" width="1000" height="1000"/>
+  </g>
+  <g>
+    <rect class="cls-2" x="296.29" y="329.42" width="407.42" height="269.2" rx="23.6" ry="23.6"/>
+    <g>
+      <polygon class="cls-2" points="423.38 478.75 445.38 478.75 497.4 530.78 497.4 378.89 445.38 430.91 423.38 430.91 423.38 478.75"/>
+      <path class="cls-2" d="M525.93,411.74c23.8,23.8,23.8,62.38,0,86.18"/>
+      <path class="cls-2" d="M551.01,386.67c37.65,37.65,37.65,98.68,0,136.33"/>
+    </g>
+    <line class="cls-2" x1="296.29" y1="575.03" x2="703.71" y2="575.03"/>
+    <g>
+      <line class="cls-2" x1="471.36" y1="598.67" x2="471.36" y2="645.76"/>
+      <line class="cls-2" x1="527.5" y1="598.67" x2="527.5" y2="645.76"/>
+      <path class="cls-2" d="M453.55,645.63h92.91c13.77,0,24.95,11.18,24.95,24.95h-142.81c0-13.77,11.18-24.95,24.95-24.95Z"/>
+    </g>
+  </g>
+</svg>

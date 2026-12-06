@@ -1,0 +1,47 @@
+# Publishes @seemeplease/inclusive-images to npm when the generated tree is tagged v*.
+#
+# This repository is a generated mirror of the See Me Please monorepo. The
+# mirror sync pushes main and the tag; this workflow checks the tree and
+# publishes it with npm provenance, so anyone can verify which commit and
+# workflow built the package. It needs approval in the npm-publish
+# environment. Nothing here runs on pull requests.
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: npm-publish
+    permissions:
+      contents: read
+      id-token: write # npm provenance and trusted publishing
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: 22
+          registry-url: https://registry.npmjs.org
+      - name: Use an npm that supports trusted publishing
+        run: npm install -g npm@11.6.2
+      - name: Check the tree before publishing
+        run: node scripts/verify-release.mjs "$GITHUB_REF_NAME"
+      - name: Publish with provenance
+        working-directory: packages/inclusive-images
+        env:
+          # Only for the very first release. After it, npm trusted publishing
+          # (this repo, this workflow, environment npm-publish) replaces it.
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: npm publish --provenance --access public
